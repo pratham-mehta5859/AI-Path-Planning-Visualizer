@@ -25,23 +25,24 @@ The project demonstrates how search algorithms explore a maze, calculate optimal
 
 ## Project Structure
 
-AI-Path-Planning-Visualizer/
-    -app.py
-    -main.py
-    -astar.py
-    -dijkstra.py
-    -maze_generator.py
-    -visualizer.py
-    -performance.py
-    -test_animation.py
-    -requirements.txt
-    -.gitignore
-    -screenshots
-    ```
-        nodes_comparison.png
-        path_comparison.png
-        time_comparison.png
-    ```
+**AI-Path-Planning-Visualizer**
+
+-app.py
+-main.py
+-astar.py
+-dijkstra.py
+-maze_generator.py
+-visualizer.py
+-performance.py
+-test_animation.py
+-requirements.txt
+-.gitignore
+-screenshots
+```
+nodes_comparison.png
+path_comparison.png
+time_comparison.png
+```
 
 ## Installation
 
