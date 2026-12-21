@@ -26,7 +26,7 @@ The project demonstrates how search algorithms explore a maze, calculate optimal
 ## Project Structure
 
 **AI-Path-Planning-Visualizer**
-
+```
 -app.py
 -main.py
 -astar.py
@@ -38,10 +38,9 @@ The project demonstrates how search algorithms explore a maze, calculate optimal
 -requirements.txt
 -.gitignore
 -screenshots
-```
-nodes_comparison.png
-path_comparison.png
-time_comparison.png
+  nodes_comparison.png
+  path_comparison.png
+  time_comparison.png
 ```
 
 ## Installation
